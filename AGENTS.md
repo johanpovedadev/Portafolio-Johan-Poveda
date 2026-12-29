@@ -4,4 +4,18 @@
 
 ## Propio de este proyecto
 
-(Completar: qué es, stack, cómo correr las pruebas, puertos que usa.)
+**Qué es:** la página web del portafolio de Johan. La miran reclutadores: nada de datos ni logros inventados.
+
+**Estructura**
+
+| Archivo | Qué hace |
+|---|---|
+| `index.html` | Todo el contenido |
+| `styles.css` | Diseño |
+| `script.js` | Interacción |
+
+**Stack:** HTML, CSS y JavaScript sin dependencias ni compilación.
+
+**Cómo probar:** abrir `index.html` en el navegador y mirarlo también en tamaño celular. Revisar que los enlaces abran.
+
+**Pruebas automáticas:** no hay. **Puertos:** ninguno.
